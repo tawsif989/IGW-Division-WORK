@@ -1,0 +1,4 @@
+shpjs 6.1.0, author Calvin Metcalf.
+The package.json declares MIT licensing.
+Source repository: https://github.com/calvinmetcalf/shapefile-js
+Package distribution: https://cdn.jsdelivr.net/npm/shpjs@6.1.0/dist/shp.js
